@@ -1,11 +1,11 @@
 **React Routes**
 
-/index 
-/user
+* /index 
+* /user
 
 
 **Express Routes**
-/api
-/api/user
-/api/user/:id
+* 1. /api
+* 1. /api/user
+* 1. /api/user/:id
 
