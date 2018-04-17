@@ -5,7 +5,7 @@
 
 
 **Express Routes**
-* 1. /api
-* 1. /api/user
-* 1. /api/user/:id
+* /api
+* /api/user
+* /api/user/:id
 
