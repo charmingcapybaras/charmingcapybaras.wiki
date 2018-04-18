@@ -8,3 +8,5 @@ April 14-17
 - [x] Testing System setup
 - [x] Continuous Integration System Setup
 - [x] Wireframes completed
+
+**Notes**
