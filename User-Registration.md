@@ -1,4 +1,4 @@
-## How do I configure the user registration workflow.
+## How do I configure the user registration workflow?
 The User registration is managed by the following components
 
 
