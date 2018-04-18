@@ -1,0 +1,9 @@
+#### Sprint Two Deliverables
+
+April 17-18
+
+- [ ] User Registration
+- [ ] Password Recovery
+- [ ] UI In place
+- [ ] Setup Mail notifications
+- [ ] Form Validation
