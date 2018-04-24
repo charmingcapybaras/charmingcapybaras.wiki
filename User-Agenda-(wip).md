@@ -21,6 +21,6 @@ The system creates the user by hashing the password and checking that there emai
 
 The user will receive a notification that they have signed up along with a link back to cancel there account.
 
-The user will be able to update there profile.
+The user will be able to update their profile.
 
 
