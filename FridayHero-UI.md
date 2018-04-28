@@ -24,7 +24,7 @@ All components were coded with HTML using the default bootstrap 4 classes along 
 * [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 * [Animate](https://daneden.github.io/animate.css/)
 
-### JS Libraries:
+### JS Libraries
 * [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 * [jQuery](http://jquery.com/)
 * [Viewport Checker](https://github.com/dirkgroenen/jQuery-viewport-checker)
