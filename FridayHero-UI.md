@@ -38,8 +38,8 @@ All components have default style defined by bootstrap 4 css file in the dist/cs
 
 ![Home Page](https://image.ibb.co/eUa54H/1.png)
 
-![Sign Up Page](https://preview.ibb.co/fUEyPH/screen_shot_2018_04_28_at_12_29_41_pm.png)
+![Sign Up Page](https://image.ibb.co/fWNk4H/22.png)
 
-![Login Page](https://preview.ibb.co/fR5cJc/screen_shot_2018_04_28_at_12_30_33_pm.png)
+![Login Page](https://image.ibb.co/iBADPH/333.png)
 
 ![Agenda Page](https://preview.ibb.co/byZhjH/screen_shot_2018_04_28_at_12_23_40_pm.png)
