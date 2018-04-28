@@ -11,6 +11,6 @@ Both the User Login and User Sign Up needs password encryption in place. The way
 ## Log In - Comparing Encrypted Password From The Database
 
 1. Validate the email address password and fetch the hashed result and salt from the database
-2. Combine the user entered password with the salt stored for that user.
+2. Integrate the entered password from the login form with the salt stored for that user.
 3. Hash the combined string with the same cryptographic algorithm used at the time of creating user.
 4. Compare the result with the stored hash.
