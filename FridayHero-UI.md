@@ -14,13 +14,13 @@ All components were coded with HTML using the default bootstrap 4 classes along 
 ### Image Source
 [Unsplash](https://unsplash.com/)
 
-### Font:
+### Font
 [Google Poppins](https://fonts.google.com/specimen/Poppins)
 
-### Icons:
+### Icons
 [Font Awesome](https://fontawesome.com/)
 
-### CSS Libraries:
+### CSS Libraries
 * [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 * [Animate](https://daneden.github.io/animate.css/)
 
@@ -34,6 +34,6 @@ All components were coded with HTML using the default bootstrap 4 classes along 
 
 All components have default style defined by bootstrap 4 css file in the dist/css folder. App uses styling rules made exclusively for the app. Each component can be customized with external styles or by using css name properties. 
 
-## Screenshots:
+## Screenshots
 
 
