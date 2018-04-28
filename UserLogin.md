@@ -1,0 +1,2 @@
+This is the main component that handles the render and the flow of the user login process. The user will be prompt to enter the user email address and password. Once the user is finished, the app will validate the email address password and fetch the hashed result and salt from the database. At this point the information, the app will compare the result with the stored hash and returns wether both password matches and start the session. 
+
