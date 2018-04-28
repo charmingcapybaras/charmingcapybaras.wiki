@@ -38,7 +38,7 @@ All components have default style defined by bootstrap 4 css file in the dist/cs
 
 ![Home Page](https://image.ibb.co/eUa54H/1.png)
 
-![Sign Up Page](https://files.slack.com/files-pri/T5B2RG0JW-FAEVBQQCU/screen_shot_2018-04-28_at_12.29.41_pm.png)
+![Sign Up Page](https://preview.ibb.co/fUEyPH/screen_shot_2018_04_28_at_12_29_41_pm.png)
 
 ![Login Page](https://files.slack.com/files-pri/T5B2RG0JW-FAEL0HT5F/screen_shot_2018-04-28_at_12.30.33_pm.png)
 
