@@ -1,5 +1,7 @@
 Notifications are processed and sent via email to individual users every Friday at 1:00 AM PST/PDT by use of a Cron scheduler. The notification alerts the user of a new weekly agenda.
 
+![](https://github.com/charmingcapybaras/charmingcapybaras/blob/master/documentation/FridayHero-Notification.png)
+
 ## Node Modules
 
 Notifications use [nodemailer](https://www.npmjs.com/package/nodemailer), an npm module for sending emails. 
