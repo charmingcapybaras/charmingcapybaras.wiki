@@ -36,4 +36,10 @@ All components have default style defined by bootstrap 4 css file in the dist/cs
 
 ## Screenshots
 
+![](https://files.slack.com/files-pri/T5B2RG0JW-FAF6MQM6W/screen_shot_2018-04-28_at_12.27.31_pm.png)
 
+![](https://files.slack.com/files-pri/T5B2RG0JW-FAEVBQQCU/screen_shot_2018-04-28_at_12.29.41_pm.png)
+
+![](https://files.slack.com/files-pri/T5B2RG0JW-FAEL0HT5F/screen_shot_2018-04-28_at_12.30.33_pm.png)
+
+![](https://files.slack.com/files-pri/T5B2RG0JW-FAEFJ1KU0/screen_shot_2018-04-28_at_12.23.40_pm.png)
