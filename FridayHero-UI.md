@@ -4,7 +4,7 @@ FridayHero UI started out with [low-fidelity design wireframes](https://xd.adobe
 
 ## Markup 
 
-All components were coded with HTML using the default bootstrap 4 classes along with some custom css classes made by the team. The dev team selected a series of color schemes, images, icons, js plugins and design trends that will be used across the pages listed below:
+All components were coded with HTML5 using the default bootstrap 4 classes along with some custom css classes made by the team. The dev team selected a series of color schemes, images, icons, js plugins and design trends that will be used across the pages listed below:
 
 ### Color Schemes
 * #C056BB
