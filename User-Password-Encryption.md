@@ -1,4 +1,4 @@
-Both the User Login and User Sign Up needs password encryption in place. The way the app hash and store passwords via [https://www.npmjs.com/package/bcrypt](bcrypt) library is being worked out with the number of rounds to use when generating a salt. 
+Both the User Login and User Sign Up needs password encryption in place. The way the app hash and store passwords via [bcrypt](https://www.npmjs.com/package/bcrypt) library is being worked out with the number of rounds to use when generating a salt. 
 
 ## Sign Up - Saving and Storing Password 
 
