@@ -15,7 +15,7 @@ All components were coded with HTML5 using the default bootstrap 4 classes along
 [Unsplash](https://unsplash.com/)
 
 ### Font
-[Google Poppins](https://fonts.google.com/specimen/Poppins)
+[Poppins](https://fonts.google.com/specimen/Poppins)
 
 ### Icons
 [Font Awesome](https://fontawesome.com/)
