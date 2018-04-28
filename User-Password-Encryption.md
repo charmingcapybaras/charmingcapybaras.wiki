@@ -8,7 +8,7 @@ Both the User Login and User Sign Up needs password encryption in place. The way
 4. Hash the combined string with a cryptographic algorithm.
 5. Save the result to the database as the password and also store the salt along side.
 
-## Log In - Fetching & Comparing Encrypted Password From The Database
+## Log In - Comparing Encrypted Password From The Database
 
 1. Validate the email address password and fetch the hashed result and salt from the database
 2. Combine the user entered password with the salt stored for that user.
